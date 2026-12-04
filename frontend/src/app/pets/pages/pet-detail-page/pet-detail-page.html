@@ -1,0 +1,33 @@
+<a class="back-link" routerLink="/pets">Back to Pets</a>
+
+@if (isLoading()) {
+<section class="message-card" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <p>Loading Pets...</p>
+</section>
+} @else if (errorMessage()) {
+<section class="message-card error-card" role="alert">
+    <h1>Could not load this pet</h1>
+    <p>{{ errorMessage() }}</p>
+    <div class="page-actions">
+        <button class="secondary-button" type="button" (click)="loadPet()">Try Again</button>
+        <a class="plain-link" routerLink="/pets">Return to Pets</a>
+    </div>
+</section>
+} @else if (pet(); as pet){
+<article class="detail-card">
+    <div class="detail-topline">
+        <span class="product-icon" aria-hidden="true"> pet.icon || '📦'</span>
+    </div>
+    <p class="eyebrow">Pet Details</p>
+    <h1>{{ pet.name }}</h1>
+    <p class="detail-location">{{ pet.description }}</p>
+    <p class="detail-location">{{ pet.category }}</p>
+    <p class="detail-location">{{ pet.price }}</p>
+    <p class="detail-location">{{ pet.photo }}</p>
+    <div class="page-actions">
+        <a [routerLink]="['/pet', pet._id, 'edit' ]">Edit Pet</a>
+        <a routerLink="/pets">Back to Catalog</a>
+    </div>
+</article>
+}

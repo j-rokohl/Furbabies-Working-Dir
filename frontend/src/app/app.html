@@ -1,0 +1,18 @@
+<div class="app-frame">
+  <header class="site-header">
+    <a class="brand" routerLink="/pets" aria-label="Pets Home">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span>FHSU Pets</span>
+    </a>
+  </header>
+  <nav class="main-nav" aria-label="Man Navigation">
+    <a routerLink="/pets">Pets</a>
+    <a class="nav-action" routerLink="/pets/new">Add Pet</a>
+  </nav>
+  <main class="page-shell">
+    <router-outlet />
+  </main>
+  <footer class="site-footer">
+    Angular catalog. 
+  </footer>
+</div>

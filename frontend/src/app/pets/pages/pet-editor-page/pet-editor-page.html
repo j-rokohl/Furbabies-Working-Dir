@@ -1,0 +1,23 @@
+<a class="back-link" routerLink="/pets">Back to Pets</a>
+
+@if (isLoading()) {
+<section class="message-card" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <p>Loading Pets...</p>
+</section>
+} @else if (errorMessage()) {
+<section class="message-card error-card" role="alert">
+    <h1>Could not load this pet</h1>
+    <p>{{ errorMessage() }}</p>
+    <div class="page-actions">
+        <button class="secondary-button" type="button" (click)="loadPet()">Try Again</button>
+        <a class="plain-link" routerLink="/pets">Return to Pets</a>
+    </div>
+</section>
+} @else {
+    <app-pet-form 
+    [petToEdit] = "petToEdit()"
+    (petSaved) = "onPetSaved()"
+    (editCancelled) = "onEditCancelled()"
+    />
+}

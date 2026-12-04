@@ -1,0 +1,238 @@
+Status: 500 	 Message: manual test 	 Time: [2026-10-18T21:01:53.832Z]
+	Stack: Error: manual test
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:53:19
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at SendStream.error (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\serve-static\index.js:120:7)
+Status: 500 	 Message: items is not defined 	 Time: [2026-10-29T03:53:44.151Z]
+	Stack: ReferenceError: items is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:23
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: items is not defined 	 Time: [2026-10-29T03:53:45.656Z]
+	Stack: ReferenceError: items is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:23
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: items is not defined 	 Time: [2026-10-29T03:53:46.422Z]
+	Stack: ReferenceError: items is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:23
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: items is not defined 	 Time: [2026-10-29T04:12:51.648Z]
+	Stack: ReferenceError: items is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:23
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: items is not defined 	 Time: [2026-10-29T04:15:48.716Z]
+	Stack: ReferenceError: items is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:23
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: page is not defined 	 Time: [2026-10-29T04:16:46.614Z]
+	Stack: ReferenceError: page is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:26
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: page is not defined 	 Time: [2026-10-29T04:16:47.565Z]
+	Stack: ReferenceError: page is not defined
+    at file:///C:/Users/julis/OneDrive/Desktop/Midterm/app.js:45:26
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:295:15
+    at processParams (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:582:12)
+    at next (C:\Users\julis\OneDrive\Desktop\Midterm\node_modules\router\index.js:291:5)
+    at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Midterm/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-00.wuekyuf.mongodb.net 	 Time: [2026-11-24T07:28:29.917Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-00.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-00.wuekyuf.mongodb.net 	 Time: [2026-11-30T11:37:39.716Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-00.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+ 	 Time: [2026-11-30T16:13:13.875Z]
+	Stack: MongoServerSelectionError: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+ 	 Time: [2026-11-30T17:55:39.906Z]
+	Stack: MongoServerSelectionError: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+ 	 Time: [2026-11-30T17:55:50.932Z]
+	Stack: MongoServerSelectionError: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+ 	 Time: [2026-11-30T17:55:51.605Z]
+	Stack: MongoServerSelectionError: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+ 	 Time: [2026-11-30T17:56:05.384Z]
+	Stack: MongoServerSelectionError: B4670000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:918:SSL alert number 80
+
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-00.wuekyuf.mongodb.net 	 Time: [2026-11-30T18:57:54.887Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-00.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-01.wuekyuf.mongodb.net 	 Time: [2026-12-01T00:04:11.236Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-01.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-01.wuekyuf.mongodb.net 	 Time: [2026-12-01T02:37:03.223Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-01.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Week-11\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllItems (file:///C:/Users/julis/OneDrive/Desktop/Week-11/backend/controllers/itemController.js:6:23)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-02.wuekyuf.mongodb.net 	 Time: [2026-12-04T19:34:09.352Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-02.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllPets (file:///C:/Users/julis/OneDrive/Desktop/Fur-Babies%20Animal%20Shelter%20Portal/backend/controllers/petController.js:6:22)

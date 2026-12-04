@@ -1,0 +1,60 @@
+<section class="product-section" aria-labelledby="product-heading">
+    <div class="section-heading list-heading">
+        <div>
+            <h2 id="product-heading">Pets</h2>
+            <p>Choose edit on a card to load its values into the form.</p>
+        </div>
+        <div class="list-actions">
+            <span class="count-badge">{{ pets.length }} {{ pets.length === 1 ? 'pet' : 'pets' }} </span>
+            <button class="secondary-button" type="button" [disabled]="isLoading" (click)="refreshRequested.emit()">
+                {{ isLoading ? 'Loading...' : 'Refresh Pets' }}
+            </button>
+        </div>
+    </div>
+
+    @if (isLoading && pets.length === 0) {
+    <section class="message-card">
+        <span class="spinner"></span>
+        <p>Loading pets...</p>
+    </section>
+    } @else if (errorMessage){
+    <section>
+        <h2>Could not load pets</h2>
+        <p>{{ errorMessage }}</p>
+        <button class="text-button" type="button" (click)="refreshRequested.emit()">Try Again</button>
+    </section>
+    } @else if (pets.length === 0) {
+    <section class="message-card">
+        <h2>No pets Yet</h2>>
+        <p>The API Responded Successfully but its pets collection is empty.</p>
+    </section>
+    } @else {
+    <section aria-labelledby="pets-heading">
+        <div class="section-heading">
+            <h2 class="pets-heading">pets</h2>
+            <span class="count-badge">{{ pets.length }}</span>
+        </div>
+
+        <div class="pet-grid">
+            @for ( pet of pets; track pet._id) {
+            <article class="pet-card">
+                <div class="pet-topline">
+                    <span class="pet-icon" aria-hidden="true">{{ pet.photo || '📦' }}</span>
+                </div>
+
+                <h3>{{ pet.name }}</h3>
+                @if (pet.description) {
+                <p class="description">{{ pet.description }}</p>
+                }
+                <p class="price">{{ pet.price | currency: 'USD' }}</p>
+                <button type="button" [routerLink]="['/pet', pet._id]">View Details</button>
+                <button class="edit-button" type="button" [routerLink]="['/pet', pet._id, 'edit']">
+                Edit Pet</button>
+                <button (click)="deleteRequested.emit(pet)">Delete</button>
+            </article>
+            }
+        </div>
+    </section>
+    }
+
+</section>
