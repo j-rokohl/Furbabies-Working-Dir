@@ -4,9 +4,7 @@ import morgan from "morgan";
 import cors from "cors";
 import fs from "node:fs";
 import path from "node:path";
-import fillTemplate from "./modules/fillTemplate.js";
 import petRouter from "./routes/petRoutes.js";
-// import { pets } from "./data/petStore.js";
 import { requestLogger } from "./middleware/requestLogger.js";
 import { errorHandler } from "./middleware/errorHandler.js";
 
@@ -19,11 +17,6 @@ app.use(cors());
 // Render temporary data for templates
 const indexTemplate = fs.readFileSync(
     path.resolve("public", "index.html"),
-    "utf8"
-);
-
-const cardTemplate = fs.readFileSync(
-    path.resolve("public", "card.html"),
     "utf8"
 );
 

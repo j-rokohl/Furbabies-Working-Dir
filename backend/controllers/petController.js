@@ -27,12 +27,22 @@ export async function createPet (req, res, next) {
         const pets = getPetsCollection();
 
         const newPet = {
-        name: req.body.name,
-        description: req.body.description ?? "",
-        category: req.body.category,
-        price: Number(req.body.price),
-        photo: req.body.photo,
+            animalId: req.body.animalId,
+            name: req.body.name,
+            species: req.body.species,
+            breed: req.body.breed ?? "",
+            ageMonths: Number(req.body.ageMonths),
+            ageLabel: req.body.ageLabel,
+            color: req.body.color,
+            sex: req.body.sex,
+            intakeDate: req.body.intakeDate,
+            adoptionFee: Number(req.body.adoptionFee),
+            status: req.body.status ?? "Available",
+            location: req.body.location ?? "Fur-Babies Animal Shelter",
+            description: req.body.description ?? "",
+            photo: req.body.photo,
         };
+
         const results = await pets.insertOne(newPet);
         const createPet = await pets.findOne({
             _id: results.insertedId,
@@ -48,12 +58,15 @@ export async function createPet (req, res, next) {
 }
 
 export async function updatePet (req, res, next) {
-    try {
-        const updates = { ...req.body };
-        delete updates._id;
-        if (updates.price !== undefined) {
-            updates.price = Number(updates.price);
-        }
+        try {
+            const updates = { ...req.body };
+            delete updates._id;
+            if (updates.ageMonths !== undefined) {
+                updates.ageMonths = Number(updates.ageMonths);
+            }
+            if (updates.adoptionFee !== undefined) {
+                    updates.adoptionFee = Number(updates.adoptionFee);
+            }
 
         await getPetsCollection().updateOne(
             { _id: req.pet._id },

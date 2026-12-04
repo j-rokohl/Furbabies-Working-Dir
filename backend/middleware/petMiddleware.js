@@ -18,7 +18,7 @@ export async function checkPet(req, res, next, value) {
         if (!pet) {
             return res.status(404).json({
                 status: "fail",
-                message: "pet not found!",
+                message: "Pet not found!",
             });
         }
 
@@ -31,25 +31,40 @@ export async function checkPet(req, res, next, value) {
 
 // Ensure required feilds are sent in POST
 export function validatePetBody(req, res, next) {
+    
     const isCreate = req.method === "POST";
-    const { name, category, price } = req.body;
+    
+    const { name, species, ageMonths, color, sex, intakeDate, adoptionFee } = req.body;
 
-    if (isCreate && (!name || !category || price === undefined)) {
+    if ( isCreate && (!name || !species || ageMonths === undefined || !color || !sex || !intakeDate || adoptionFee === undefined)) {
         return res.status(400).json({
             status: "fail",
-            message: "name, category, and price are required."
+            message:
+                "name, species, ageMonths, color, sex, intakeDate, and adoptionFee are required.",
         });
     }
 
-    if (price !== undefined) {
-        const numericPrice = Number(price);
+    if (ageMonths !== undefined) {
+        const numericAge = Number(ageMonths);
 
-        if (Number.isNaN(numericPrice) || numericPrice < 0) {
+        if (Number.isNaN(numericAge) || numericAge < 0) {
             return res.status(400).json({
                 status: "fail",
-                message: "Price must be a non-negative number."
+                message: "ageMonths must be a non-negative number.",
             });
         }
     }
+
+    if (adoptionFee !== undefined) {
+        const numericFee = Number(adoptionFee);
+
+        if (Number.isNaN(numericFee) || numericFee < 0) {
+            return res.status(400).json({
+                status: "fail",
+                message: "adoptionFee must be a non-negative number.",
+            });
+        }
+    }
+
     next();
 }
