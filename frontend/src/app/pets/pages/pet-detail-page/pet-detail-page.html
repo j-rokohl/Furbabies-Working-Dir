@@ -14,20 +14,37 @@
         <a class="plain-link" routerLink="/pets">Return to Pets</a>
     </div>
 </section>
-} @else if (pet(); as pet){
+} @else if (pet(); as pet) {
 <article class="detail-card">
-    <div class="detail-topline">
-        <span class="product-icon" aria-hidden="true"> pet.icon || '📦'</span>
-    </div>
     <p class="eyebrow">Pet Details</p>
     <h1>{{ pet.name }}</h1>
-    <p class="detail-location">{{ pet.description }}</p>
-    <p class="detail-location">{{ pet.category }}</p>
-    <p class="detail-location">{{ pet.price }}</p>
-    <p class="detail-location">{{ pet.photo }}</p>
+    @if (pet.photo) {
+        <img [src]="pet.photo" [alt]="pet.name">
+    }
+    @if (pet.description) {
+        <p class="detail-location">{{ pet.description }}</p>
+    }
+    @if (pet.animalId) {
+        <p class="detail-location">Shelter ID: {{ pet.animalId }}</p>
+    }
+    <p class="detail-location">Species: {{ pet.species }}</p>
+    @if (pet.breed) {
+        <p class="detail-location">Breed: {{ pet.breed }}</p>
+    }
+    <p class="detail-location">Age: {{ pet.ageLabel || (pet.ageMonths + ' months') }}</p>
+    <p class="detail-location">Color: {{ pet.color }}</p>
+    <p class="detail-location">Sex: {{ pet.sex }}</p>
+    <p class="detail-location">First Day at CCACS: {{ pet.intakeDate }}</p>
+    <p class="detail-location">Adoption Fee: {{ pet.adoptionFee | currency }}</p>
+    @if (pet.status) {
+        <p class="detail-location">Status: {{ pet.status }}</p>
+    }
+    @if (pet.location) {
+        <p class="detail-location">Location: {{ pet.location }}</p>
+    }
     <div class="page-actions">
-        <a [routerLink]="['/pet', pet._id, 'edit' ]">Edit Pet</a>
-        <a routerLink="/pets">Back to Catalog</a>
+        <a [routerLink]="['/pet', pet._id, 'edit']">Edit Pet</a>
+        <a routerLink="/pets">Back to Pets</a>
     </div>
 </article>
 }

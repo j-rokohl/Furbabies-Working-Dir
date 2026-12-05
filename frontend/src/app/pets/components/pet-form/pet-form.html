@@ -1,10 +1,10 @@
 <section class="form-section" aria-labelledby="form-heading">
     <div class="section-heading">
-        <h2 id="form-heading">{{ petToEdit ? 'Edit Pet' : 'Add an Pet' }}</h2>
+        <h2 id="form-heading">{{ petToEdit ? 'Edit Pet' : 'Add a Pet' }}</h2>
         @if (petToEdit) {
             <p>Update the fields to save your changes.</p>
         } @else {
-            <p>Enter pet details. The database created the product ID.</p>
+            <p>Enter pet details. The database creates the pet ID.</p>
         }
     </div>
 
@@ -18,32 +18,103 @@
         <div class="form-grid">
 
             <div class="form-field">
+                <label for="animalId">Shelter ID</label>
+                <input type="text" id="animalId" formControlName="animalId" autocomplete="off" />
+            </div>
+
+            <div class="form-field">
                 <label for="name">Pet Name <span class="required-label">Required</span></label>
                 <input type="text" id="name" formControlName="name" autocomplete="off" />
                 @if (petForm.controls.name.touched && petForm.controls.name.hasError('required')) {
-                    <small class="field-error">Enter a product name.</small>
+                    <small class="field-error">Enter a pet name.</small>
                 }
             </div>
 
             <div class="form-field">
-                <label for="description">Pet Description</label>
+                <label for="species">Species <span class="required-label">Required</span></label>
+                <input type="text" id="species" formControlName="species" autocomplete="off" />
+                @if (petForm.controls.species.touched && petForm.controls.species.hasError('required')) {
+                    <small class="field-error">Enter a species.</small>
+                }
+            </div>
+
+            <div class="form-field">
+                <label for="breed">Breed</label>
+                <input type="text" id="breed" formControlName="breed" autocomplete="off" />
+            </div>
+
+            <div class="form-field">
+                <label for="ageMonths">Age (Months) <span class="required-label">Required</span></label>
+                <input type="number" id="ageMonths" min="0" step="1" formControlName="ageMonths" />
+                @if (petForm.controls.ageMonths.touched && petForm.controls.ageMonths.hasError('required')) {
+                    <small class="field-error">Enter age in months.</small>
+                }
+                @if (petForm.controls.ageMonths.touched && petForm.controls.ageMonths.hasError('min')) {
+                    <small class="field-error">Age must be zero or more.</small>
+                }
+            </div>
+
+            <div class="form-field">
+                <label for="ageLabel">Age Label</label>
+                <input type="text" id="ageLabel" formControlName="ageLabel" autocomplete="off" />
+            </div>
+
+            <div class="form-field">
+                <label for="color">Color <span class="required-label">Required</span></label>
+                <input type="text" id="color" formControlName="color" autocomplete="off" />
+                @if (petForm.controls.color.touched && petForm.controls.color.hasError('required')) {
+                    <small class="field-error">Enter a color.</small>
+                }
+            </div>
+
+            <div class="form-field">
+                <label for="sex">Sex <span class="required-label">Required</span></label>
+                <select id="sex" formControlName="sex">
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Unknown">Unknown</option>
+                </select>
+                @if (petForm.controls.sex.touched && petForm.controls.sex.hasError('required')) {
+                    <small class="field-error">Select a sex.</small>
+                }
+            </div>
+
+            <div class="form-field">
+                <label for="intakeDate">Intake Date <span class="required-label">Required</span></label>
+                <input type="date" id="intakeDate" formControlName="intakeDate" />
+                @if (petForm.controls.intakeDate.touched && petForm.controls.intakeDate.hasError('required')) {
+                    <small class="field-error">Enter an intake date.</small>
+                }
+            </div>
+
+            <div class="form-field">
+                <label for="adoptionFee">Adoption Fee <span class="required-label">Required</span></label>
+                <input type="number" id="adoptionFee" min="0" step="1" formControlName="adoptionFee" />
+                @if (petForm.controls.adoptionFee.touched && petForm.controls.adoptionFee.hasError('required')) {
+                    <small class="field-error">Enter an adoption fee.</small>
+                }
+                @if (petForm.controls.adoptionFee.touched && petForm.controls.adoptionFee.hasError('min')) {
+                    <small class="field-error">Adoption fee must be zero or more.</small>
+                }
+            </div>
+
+            <div class="form-field">
+                <label for="status">Status</label>
+                <select id="status" formControlName="status">
+                    <option value="Available">Available</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Adopted">Adopted</option>
+                </select>
+            </div>
+
+            <div class="form-field">
+                <label for="location">Location</label>
+                <input type="text" id="location" formControlName="location" autocomplete="off" />
+            </div>
+
+            <div class="form-field">
+                <label for="description">Description</label>
                 <input type="text" id="description" formControlName="description" autocomplete="off" />
-            </div>
-
-            <div class="form-field">
-                <label for="category">Pet Category <span class="required-label">Required</span></label>
-                <input type="text" id="category" formControlName="category" autocomplete="off" />
-                @if (petForm.controls.category.touched && petForm.controls.category.hasError('required')) {
-                    <small class="field-error">Enter a category.</small>
-                }
-            </div>
-
-            <div class="form-field">
-                <label for="price">Price <span class="required-label">Required</span></label>
-                <input type="number" id="price" min="0" step="0.01" formControlName="price" />
-                @if (petForm.controls.price.touched && petForm.controls.price.hasError('min')) {
-                    <small class="field-error">Price must be zero or more.</small>
-                }
             </div>
 
             <div class="form-field">

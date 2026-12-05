@@ -1,12 +1,12 @@
-import { CurrencyPipe } from '@angular/common';
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Pet } from '../../models/pets';
 import { RouterLink } from '@angular/router';
+import { CurrencyPipe } from '@angular/common';
 
 @Component ({
     selector: 'app-pet-list',
     standalone: true,
-    imports: [CurrencyPipe, RouterLink],
+    imports: [RouterLink, CurrencyPipe],
     templateUrl: './pet-list.html',
     styleUrl: 'pet-list.css',
 })

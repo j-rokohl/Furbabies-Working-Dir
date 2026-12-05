@@ -5,7 +5,7 @@
             <p>Choose edit on a card to load its values into the form.</p>
         </div>
         <div class="list-actions">
-            <span class="count-badge">{{ pets.length }} {{ pets.length === 1 ? 'pet' : 'pets' }} </span>
+            <span class="count-badge">{{ pets.length }} {{ pets.length === 1 ? 'pet' : 'pets' }}</span>
             <button class="secondary-button" type="button" [disabled]="isLoading" (click)="refreshRequested.emit()">
                 {{ isLoading ? 'Loading...' : 'Refresh Pets' }}
             </button>
@@ -17,7 +17,7 @@
         <span class="spinner"></span>
         <p>Loading pets...</p>
     </section>
-    } @else if (errorMessage){
+    } @else if (errorMessage) {
     <section>
         <h2>Could not load pets</h2>
         <p>{{ errorMessage }}</p>
@@ -25,7 +25,7 @@
     </section>
     } @else if (pets.length === 0) {
     <section class="message-card">
-        <h2>No pets Yet</h2>>
+        <h2>No pets Yet</h2>
         <p>The API Responded Successfully but its pets collection is empty.</p>
     </section>
     } @else {
@@ -35,26 +35,55 @@
             <span class="count-badge">{{ pets.length }}</span>
         </div>
 
-        <div class="pet-grid">
-            @for ( pet of pets; track pet._id) {
-            <article class="pet-card">
-                <div class="pet-topline">
-                    <span class="pet-icon" aria-hidden="true">{{ pet.photo || '📦' }}</span>
+        <div class="container">
+            <div class="columns is-multiline">
+                @for (pet of pets; track pet._id) {
+                <div class="column is-one-third-desktop is-half-tablet">
+                    <div class="card">
+                        @if (pet.photo) {
+                        <img [src]="pet.photo" [alt]="pet.name">
+                        }
+                        @if (pet.name) {
+                        <p>Name: {{ pet.name }}</p>
+                        }
+                        @if (pet.animalId) {
+                        <p>Id: {{ pet.animalId }}</p>
+                        }
+                        @if (pet.species) {
+                        <p>Species: {{ pet.species }}</p>
+                        }
+                        @if (pet.breed) {
+                        <p>Breed: {{ pet.breed }}</p>
+                        }
+                        @if (pet.ageLabel) {
+                        <p>Age: {{ pet.ageLabel }}</p>
+                        } @else if (pet.ageMonths !== undefined) {
+                        <p>Age: {{ pet.ageMonths }} months</p>
+                        }
+                        @if (pet.color) {
+                        <p>Color: {{ pet.color }}</p>
+                        }
+                        @if (pet.sex) {
+                        <p>Sex: {{ pet.sex }}</p>
+                        }
+                        @if (pet.intakeDate) {
+                        <p>Intake Date: {{ pet.intakeDate }}</p>
+                        }
+                        @if (pet.adoptionFee !== undefined) {
+                        <p>Adoption Fee: {{ pet.adoptionFee | currency }}</p>
+                        }
+                        @if (pet.location) {
+                        <p>Location: {{ pet.location }}</p>
+                        }
+                        <button type="button" [routerLink]="['/pet', pet._id]">View Details</button>
+                        <button class="edit-button" type="button" [routerLink]="['/pet', pet._id, 'edit']">Edit
+                            Pet</button>
+                        <button type="button" (click)="deleteRequested.emit(pet)">Delete</button>
+                    </div>
                 </div>
-
-                <h3>{{ pet.name }}</h3>
-                @if (pet.description) {
-                <p class="description">{{ pet.description }}</p>
                 }
-                <p class="price">{{ pet.price | currency: 'USD' }}</p>
-                <button type="button" [routerLink]="['/pet', pet._id]">View Details</button>
-                <button class="edit-button" type="button" [routerLink]="['/pet', pet._id, 'edit']">
-                Edit Pet</button>
-                <button (click)="deleteRequested.emit(pet)">Delete</button>
-            </article>
-            }
+            </div>
         </div>
     </section>
     }
-
 </section>

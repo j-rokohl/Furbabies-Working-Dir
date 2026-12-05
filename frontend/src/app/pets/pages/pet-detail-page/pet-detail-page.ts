@@ -4,10 +4,11 @@ import { PetService } from '../../services/pet.service';
 import { Pet } from '../../models/pets';
 import { finalize } from 'rxjs';
 import { HttpErrorResponse } from '@angular/common/http';
+import { CurrencyPipe } from '@angular/common';
 
 @Component({
   selector: 'app-pet-detail-page',
-  imports: [RouterLink],
+  imports: [RouterLink, CurrencyPipe],
   templateUrl: './pet-detail-page.html',
   styleUrl: './pet-detail-page.css',
 })

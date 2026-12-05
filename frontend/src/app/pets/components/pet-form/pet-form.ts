@@ -1,6 +1,6 @@
 import { Component, signal, OnChanges, inject, Input, Output, EventEmitter, SimpleChanges } from '@angular/core';
 import { HttpErrorResponse } from '@angular/common/http';
-import { Pet, PetInput } from '../../models/pets';
+import { AdoptionStatus, Pet, PetInput, PetSex } from '../../models/pets';
 import { PetService } from '../../services/pet.service';
 import { finalize } from 'rxjs';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
@@ -25,20 +25,51 @@ export class PetForm implements OnChanges {
     successMessage = signal('');
 
     petForm = new FormGroup({
+        animalId: new FormControl('', {
+            nonNullable: true,
+        }),
         name: new FormControl('', {
             nonNullable: true,
             validators: [Validators.required],
         }),
-        description: new FormControl('', {
-            nonNullable: true,
-        }),
-        category: new FormControl('', {
+        species: new FormControl('', {
             nonNullable: true,
             validators: [Validators.required],
         }),
-        price: new FormControl(0, {
+        breed: new FormControl('', {
+            nonNullable: true,
+        }),
+        ageMonths: new FormControl(0, {
             nonNullable: true,
             validators: [Validators.required, Validators.min(0)],
+        }),
+        ageLabel: new FormControl('', {
+            nonNullable: true,
+        }),
+        color: new FormControl('', {
+            nonNullable: true,
+            validators: [Validators.required],
+        }),
+        sex: new FormControl<PetSex>('Unknown', {
+            nonNullable: true,
+            validators: [Validators.required],
+        }),
+        intakeDate: new FormControl('', {
+            nonNullable: true,
+            validators: [Validators.required],
+        }),
+        adoptionFee: new FormControl(0, {
+            nonNullable: true,
+            validators: [Validators.required, Validators.min(0)],
+        }),
+        status: new FormControl<AdoptionStatus>('Available', {
+            nonNullable: true,
+        }),
+        location: new FormControl('Fur-Babies Animal Shelter', {
+            nonNullable: true,
+        }),
+        description: new FormControl('', {
+            nonNullable: true,
         }),
         photo: new FormControl('', {
             nonNullable: true,
@@ -54,12 +85,21 @@ export class PetForm implements OnChanges {
         if (this.petToEdit) {
             this.successMessage.set('');
             this.petForm.setValue({
+                animalId: this.petToEdit.animalId ?? '',
                 name: this.petToEdit.name,
+                species: this.petToEdit.species,
+                breed: this.petToEdit.breed ?? '',
+                ageMonths: this.petToEdit.ageMonths,
+                ageLabel: this.petToEdit.ageLabel ?? '',
+                color: this.petToEdit.color,
+                sex: this.petToEdit.sex,
+                intakeDate: this.petToEdit.intakeDate,
+                adoptionFee: this.petToEdit.adoptionFee,
+                status: this.petToEdit.status ?? 'Available',
+                location: this.petToEdit.location ?? 'Fur-Babies Animal Shelter',
                 description: this.petToEdit.description ?? '',
-                category: this.petToEdit.category,
-                price: this.petToEdit.price,
                 photo: this.petToEdit.photo ?? '',
-            })
+            });
         } else {
             this.resetForm();
         }
@@ -75,23 +115,39 @@ export class PetForm implements OnChanges {
         this.successMessage.set('');
         this.isSaving.set(true);
 
-
         const values = this.petForm.getRawValue();
+        const trimmedBreed = values.breed.trim();
+        const trimmedAnimalId = values.animalId.trim();
+        const trimmedAgeLabel = values.ageLabel.trim();
+        const trimmedLocation = values.location.trim();
+        const trimmedPhoto = values.photo.trim();
+
         const petInput: PetInput = {
+            animalId: trimmedAnimalId || undefined,
             name: values.name.trim(),
+            species: values.species.trim(),
+            breed: trimmedBreed || undefined,
+            ageMonths: Number(values.ageMonths),
+            ageLabel: trimmedAgeLabel || undefined,
+            color: values.color.trim(),
+            sex: values.sex,
+            intakeDate: values.intakeDate.trim(),
+            adoptionFee: Number(values.adoptionFee),
+            status: values.status,
+            location: trimmedLocation || 'Fur-Babies Animal Shelter',
             description: values.description.trim(),
-            category: values.category.trim(),
-            price: values.price,
-            photo: values.photo.trim(),
-        }
+            photo: trimmedPhoto || undefined,
+        };
 
         const petBeingEdited = this.petToEdit;
-        const saveRequest = petBeingEdited ? this.petService.updatePet(petBeingEdited._id, petInput) :
-            this.petService.createPet(petInput);
+        const saveRequest = petBeingEdited
+            ? this.petService.updatePet(petBeingEdited._id, petInput)
+            : this.petService.createPet(petInput);
 
         saveRequest.pipe(finalize(() => this.isSaving.set(false))).subscribe({
             next: () => {
-                this.successMessage.set(petBeingEdited ? "Pet updated successfully." : "Pet added successfully."
+                this.successMessage.set(
+                    petBeingEdited ? 'Pet updated successfully.' : 'Pet added successfully.'
                 );
                 if (!petBeingEdited) {
                     this.resetForm();
@@ -100,7 +156,7 @@ export class PetForm implements OnChanges {
             },
             error: (error: unknown) => {
                 this.errorMessage.set(this.getErrorMessage(error));
-            }
+            },
         });
     }
 
@@ -117,12 +173,21 @@ export class PetForm implements OnChanges {
 
     private resetForm(): void {
         this.petForm.reset({
+            animalId: '',
             name: '',
+            species: '',
+            breed: '',
+            ageMonths: 0,
+            ageLabel: '',
+            color: '',
+            sex: 'Unknown',
+            intakeDate: '',
+            adoptionFee: 0,
+            status: 'Available',
+            location: 'Fur-Babies Animal Shelter',
             description: '',
-            category: '',
-            price: 0,
             photo: '',
-        })
+        });
     }
 
     private getErrorMessage(error: unknown): string {

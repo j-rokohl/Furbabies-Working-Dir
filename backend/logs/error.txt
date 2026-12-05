@@ -272,3 +272,15 @@ Status: 500 	 Message: indexTemplate is not defined 	 Time: [2026-12-04T21:57:47
     at processParams (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\router\index.js:582:12)
     at next (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\router\index.js:291:5)
     at requestLogger (file:///C:/Users/julis/OneDrive/Desktop/Fur-Babies%20Animal%20Shelter%20Portal/backend/middleware/requestLogger.js:23:5)
+Status: 500 	 Message: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-01.wuekyuf.mongodb.net 	 Time: [2026-12-05T05:33:17.245Z]
+	Stack: MongoServerSelectionError: getaddrinfo ENOTFOUND ac-u1mpznp-shard-00-01.wuekyuf.mongodb.net
+    at Topology.selectServer (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\sdam\topology.js:348:38)
+    at async executeOperationWithRetries (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:181:18)
+    at async executeOperation (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:85:16)
+    at async FindCursor._initialize (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\find_cursor.js:62:26)
+    at async FindCursor.cursorInit (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:619:27)
+    at async FindCursor.fetchBatch (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:653:13)
+    at async FindCursor.next (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:325:17)
+    at async [Symbol.asyncIterator] (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:253:34)
+    at async FindCursor.toArray (C:\Users\julis\OneDrive\Desktop\Fur-Babies Animal Shelter Portal\backend\node_modules\mongodb\lib\cursor\abstract_cursor.js:405:26)
+    at async getAllPets (file:///C:/Users/julis/OneDrive/Desktop/Fur-Babies%20Animal%20Shelter%20Portal/backend/controllers/petController.js:6:22)
