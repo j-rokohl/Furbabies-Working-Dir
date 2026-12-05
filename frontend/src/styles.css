@@ -1,15 +1,95 @@
 @charset "UTF-8";
 
-
 .purple-page {
-      min-height: 100vh;
-      background-color: #5b21b6;
-    }
+  min-height: 100vh;
+background-color: #5b21b6;
+opacity: 1;
+background-image: radial-gradient(#3d3d9e 0.6000000000000001px, #5b21b6 0.6000000000000001px);
+background-size: 6px 6px;
+}
+
 .card {
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-    }
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-content.is-flex-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-bottom-buttons {
+  display: flex;
+  width: 100%;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.card-bottom-buttons .button {
+  flex: 1;
+  margin-right: 0 !important; /* Overrides Bulma's default button spacing */
+}
+
+.button.is-lifting {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button.is-lifting:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(100, 100, 100, 0.35);
+}
+
+.button.is-lifting:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Increases overall navbar height (default is 3.25rem / 52px) */
+.navbar.is-tall {
+  min-height: 4.75rem; /* ~76px */
+}
+
+/* Ensures brand items, links, and mobile burger match the taller height */
+.navbar.is-tall .navbar-brand,
+.navbar.is-tall .navbar-brand > .navbar-item,
+.navbar.is-tall .navbar-burger {
+  min-height: 4.75rem;
+}
+
+/* Optional: slightly larger brand text and avatar to match the taller bar */
+.navbar.is-tall .navbar-brand .navbar-item {
+  font-size: 1.2rem;
+}
+
+.navbar.is-tall .avatar-circle {
+  width: 36px;
+  height: 36px;
+  font-size: 0.9rem;
+}
+
+.brand-text{
+  margin-left: -5px;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+footer .arrow::after {
+  content: " \203A"; /* Unicode for single right-pointing angle quotation mark (›) */
+  display: inline-block; /* Prevents the caret from being underlined on hover */
+  margin-left: 4px;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+/* Optional: Subtle nudge on hover */
+footer .arrow:hover::after {
+  transform: translateX(3px);
+}
 
 /*! bulma.io v1.0.4 | MIT License | github.com/jgthms/bulma */
 /* Bulma Utilities */

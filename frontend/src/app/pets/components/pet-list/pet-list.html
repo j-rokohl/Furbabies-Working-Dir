@@ -41,44 +41,52 @@
                 <div class="column is-one-third-desktop is-half-tablet">
                     <div class="card">
                         @if (pet.photo) {
-                        <img [src]="pet.photo" [alt]="pet.name">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img [src]="pet.photo" [alt]="pet.name">
+                            </figure>
+                        </div>
                         }
-                        @if (pet.name) {
-                        <p>Name: {{ pet.name }}</p>
-                        }
-                        @if (pet.animalId) {
-                        <p>Id: {{ pet.animalId }}</p>
-                        }
-                        @if (pet.species) {
-                        <p>Species: {{ pet.species }}</p>
-                        }
-                        @if (pet.breed) {
-                        <p>Breed: {{ pet.breed }}</p>
-                        }
-                        @if (pet.ageLabel) {
-                        <p>Age: {{ pet.ageLabel }}</p>
-                        } @else if (pet.ageMonths !== undefined) {
-                        <p>Age: {{ pet.ageMonths }} months</p>
-                        }
-                        @if (pet.color) {
-                        <p>Color: {{ pet.color }}</p>
-                        }
-                        @if (pet.sex) {
-                        <p>Sex: {{ pet.sex }}</p>
-                        }
-                        @if (pet.intakeDate) {
-                        <p>Intake Date: {{ pet.intakeDate }}</p>
-                        }
-                        @if (pet.adoptionFee !== undefined) {
-                        <p>Adoption Fee: {{ pet.adoptionFee | currency }}</p>
-                        }
-                        @if (pet.location) {
-                        <p>Location: {{ pet.location }}</p>
-                        }
-                        <button type="button" [routerLink]="['/pet', pet._id]">View Details</button>
-                        <button class="edit-button" type="button" [routerLink]="['/pet', pet._id, 'edit']">Edit
-                            Pet</button>
-                        <button type="button" (click)="deleteRequested.emit(pet)">Delete</button>
+                        <div class="card-content is-flex is-flex-direction-column is-flex-grow-1">
+                            @if (pet.name) {
+                            <p class="title is-5">{{ pet.name }}</p>
+                            }
+                            @if (pet.animalId) {
+                            <p class="subtitle is-6 has-text-grey">Id: {{ pet.animalId }}</p>
+                            }
+                            @if (pet.species) {
+                            <p><strong>Species:</strong> {{ pet.species }}</p>
+                            }
+                            @if (pet.breed) {
+                            <p><strong>Breed:</strong> {{ pet.breed }}</p>
+                            }
+                            @if (pet.ageLabel) {
+                            <p><strong>Age:</strong> {{ pet.ageLabel }}</p>
+                            } @else if (pet.ageMonths !== undefined) {
+                            <p><strong>Age:</strong> {{ pet.ageMonths }} months</p>
+                            }
+                            @if (pet.color) {
+                            <p><strong>Color:</strong> {{ pet.color }}</p>
+                            }
+                            @if (pet.sex) {
+                            <p><strong>Sex:</strong> {{ pet.sex }}</p>
+                            }
+                            @if (pet.intakeDate) {
+                            <p><strong>Intake Date:</strong> {{ pet.intakeDate }}</p>
+                            }
+                            @if (pet.adoptionFee !== undefined) {
+                            <p><strong>Adoption Fee:</strong> {{ pet.adoptionFee | currency }}</p>
+                            }
+                            @if (pet.location) {
+                            <p><strong>Location:</strong> {{ pet.location }}</p>
+                            }
+                            <div class="buttons card-bottom-buttons">
+                                <button class="button is-danger is-lifting" type="button" [routerLink]="['/pet', pet._id]">View Details</button>
+                                <button class="button is-danger is-lifting" type="button" [routerLink]="['/pet', pet._id, 'edit']">Edit
+                                    Pet</button>
+                                <button class="button is-danger is-lifting" type="button" (click)="deleteRequested.emit(pet)">Delete</button>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 }
