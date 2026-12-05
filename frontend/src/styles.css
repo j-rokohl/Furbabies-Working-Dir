@@ -2,10 +2,10 @@
 
 .purple-page {
   min-height: 100vh;
-background-color: #5b21b6;
-opacity: 1;
-background-image: radial-gradient(#3d3d9e 0.6000000000000001px, #5b21b6 0.6000000000000001px);
-background-size: 6px 6px;
+  background-color: #5b21b6;
+  opacity: 1;
+  background-image: radial-gradient(#3d3d9e 0.6000000000000001px, #5b21b6 0.6000000000000001px);
+  background-size: 6px 6px;
 }
 
 .card {
@@ -78,7 +78,7 @@ footer a {
   color: #ffffff;
 }
 
-footer .arrow::after {
+.arrow::after {
   content: " \203A"; /* Unicode for single right-pointing angle quotation mark (›) */
   display: inline-block; /* Prevents the caret from being underlined on hover */
   margin-left: 4px;
@@ -87,9 +87,53 @@ footer .arrow::after {
 }
 
 /* Optional: Subtle nudge on hover */
-footer .arrow:hover::after {
+.arrow:hover::after {
   transform: translateX(3px);
 }
+
+.heading-2-shadow {
+  color: #ffffff !important;
+  text-shadow: 0.07em 0.07em 0em #380b80;
+}
+
+.heading-6-shadow {
+  color: #ffffff !important;
+  text-shadow: 0.08em 0.08em 0em #380b80;
+}
+
+/* Desktop-only danger underline for .navbar-start links */
+@media screen and (min-width: 1024px) {
+  .navbar.is-black .navbar-start .navbar-item {
+    position: relative;
+    background-color: transparent !important; /* Prevents Bulma's grey hover box */
+    transition: color 0.2s ease;
+  }
+
+  .navbar.is-black .navbar-start .navbar-item:hover {
+    color: #ffffff;
+  }
+
+  /* Animated danger underline bar */
+  .navbar.is-black .navbar-start .navbar-item::after {
+    content: "";
+    position: absolute;
+    bottom: 0.75rem; /* Sits neatly beneath the text in your tall navbar */
+    left: 0.75rem;
+    right: 0.75rem;
+    height: 3px;
+    background-color: #f14668; /* Bulma danger red */
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+  }
+
+  .navbar.is-black .navbar-start .navbar-item:hover::after,
+  .navbar.is-black .navbar-start .navbar-item.is-active::after {
+    transform: scaleX(1);
+  }
+}
+
 
 /*! bulma.io v1.0.4 | MIT License | github.com/jgthms/bulma */
 /* Bulma Utilities */

@@ -11,7 +11,7 @@
     "intakeDate": "2026-12-04",
     "adoptionFee": 25,
     "status": "Available",
-    "location": "City of Corpus Christi Animal Care",
+    "location": "Fur-Babies Animal Shelter",
     "description": "Sweet, gentle cocker spaniel who enjoys calm walks, warm naps, and friendly attention from staff and visitors.",
     "photo": "./assets/lady-may-800.jpg"
   },
@@ -26,7 +26,7 @@
     "intakeDate": "2026-11-28",
     "adoptionFee": 15,
     "status": "Available",
-    "location": "City of Corpus Christi Animal Care",
+    "location": "Fur-Babies Animal Shelter",
     "description": "Playful domestic shorthair tabby who chases feather wands and curls up right beside you once he settles in.",
     "photo": "./assets/miso-800.jpg"
   },
@@ -42,7 +42,7 @@
     "intakeDate": "2026-11-19",
     "adoptionFee": 25,
     "status": "Available",
-    "location": "City of Corpus Christi Animal Care",
+    "location": "Fur-Babies Animal Shelter",
     "description": "Energetic and eager to please with basic cues learned; great match for an active household with yard time.",
     "photo": "./assets/buddy-800.jpg"
   },
@@ -58,7 +58,7 @@
     "intakeDate": "2026-12-01",
     "adoptionFee": 20,
     "status": "Available",
-    "location": "City of Corpus Christi Animal Care",
+    "location": "Fur-Babies Animal Shelter",
     "description": "Curious young calico with bright eyes and a quiet purr; loves sunny window perches and crinkle toys.",
     "photo": "./assets/cleo-800.jpg"
   },
@@ -74,7 +74,7 @@
     "intakeDate": "2026-11-05",
     "adoptionFee": 0,
     "status": "Pending",
-    "location": "City of Corpus Christi Animal Care",
+    "location": "Fur-Babies Animal Shelter",
     "description": "Laid-back senior companion who prefers short strolls, cozy blankets, and a low-key routine.",
     "photo": "./assets/rufus-800.jpg"
   },
@@ -90,7 +90,7 @@
     "intakeDate": "2026-12-03",
     "adoptionFee": 35,
     "status": "Available",
-    "location": "City of Corpus Christi Animal Care",
+    "location": "Fur-Babies Animal Shelter",
     "description": "Bright, bouncy puppy full of curiosity; ready for training, socialization, and plenty of enrichment.",
     "photo": "./assets/piper-800.jpg"
   }
