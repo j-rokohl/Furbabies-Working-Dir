@@ -72,7 +72,7 @@ export class PetForm implements OnChanges {
         description: new FormControl('', {
             nonNullable: true,
         }),
-        photo: new FormControl('', {
+        photo: new FormControl('./no-photo.jpg', {
             nonNullable: true,
         }),
     });
@@ -99,7 +99,7 @@ export class PetForm implements OnChanges {
                 status: this.petToEdit.status ?? 'Available',
                 location: this.petToEdit.location ?? 'Fur-Babies Animal Shelter',
                 description: this.petToEdit.description ?? '',
-                photo: this.petToEdit.photo ?? '',
+                photo: this.petToEdit.photo ?? './no-photo.jpg',
             });
         } else {
             this.resetForm();
@@ -137,7 +137,7 @@ export class PetForm implements OnChanges {
             status: values.status,
             location: trimmedLocation || 'Fur-Babies Animal Shelter',
             description: values.description.trim(),
-            photo: trimmedPhoto || undefined,
+            photo: trimmedPhoto || './no-photo.jpg',
         };
 
         const petBeingEdited = this.petToEdit;
@@ -187,7 +187,7 @@ export class PetForm implements OnChanges {
             status: 'Available',
             location: 'Fur-Babies Animal Shelter',
             description: '',
-            photo: '',
+            photo: './no-photo.jpg',
         });
     }
 

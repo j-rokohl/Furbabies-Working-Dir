@@ -35,11 +35,9 @@
                 <h1 class="title is-2 mb-4">{{ pet.name }}</h1>
 
                 <!-- Rounded Image Inside Card Content (Not .card-image) -->
-                @if (pet.photo) {
                 <figure class="image mb-5">
-                    <img class="pet-detail-photo photo-round" [src]="pet.photo" [alt]="pet.name">
+                    <img [src]="pet.photo || './no-photo.jpg'" [alt]="pet.name" class="pet-detail-photo photo-round">
                 </figure>
-                }
 
                 @if (pet.description) {
                 <p class="content is-medium mb-5">{{ pet.description }}</p>

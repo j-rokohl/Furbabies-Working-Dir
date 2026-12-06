@@ -29,20 +29,20 @@
         } @else {
         <section aria-labelledby="pets-heading">
             <p class="title is-6 has-text-weight-bold has-text-white mt-4 heading-6-shadow">
-                Showing {{ pets.length }} of {{ pets.length }} {{ pets.length === 1 ? 'pet' : 'pets' }}</p>
+            Showing {{ startItem() }} - {{ endItem() }} of {{ pets.length }}    
+            </p>
             <div class="columns is-multiline">
-                @for (pet of pets; track pet._id) {
+                @for (pet of pagedPets(); track pet._id) {
                 <div class="column is-one-third-desktop is-half-tablet">
                     <div class="card">
-                        @if (pet.photo) {
                         <div class="card-image">
-                            <figure class="image is-4by3">
-                                <img [src]="pet.photo" [alt]="pet.name">
+                            <figure class="image is-3by2">
+                                <img [src]="pet.photo || './no-photo.jpg'" [alt]="pet.name" style="object-fit: cover;">
                             </figure>
                         </div>
-                        }
                         <div class="card-content is-flex is-flex-direction-column is-flex-grow-1">
-                            <div class="is-flex is-justify-content-space-between is-align-items-flex-start mb-3" style="gap: 0.75rem;">
+                            <div class="is-flex is-justify-content-space-between is-align-items-flex-start mb-3"
+                                style="gap: 0.75rem;">
                                 <div>
                                     @if (pet.name) {
                                     <p class="title is-5 is-uppercase mb-1">{{ pet.name }}</p>
@@ -96,6 +96,29 @@
                 </div>
                 }
             </div>
+            @if (totalPages() > 1) {
+            <nav class="pagination is-centered mt-5" role="navigation" aria-label="pagination">
+                <button type="button" class="pagination-previous button is-white" [disabled]="currentPage() === 1"
+                    (click)="goToPage(currentPage() - 1)">
+                    Previous
+                </button>
+                <button type="button" class="pagination-next button is-white"
+                    [disabled]="currentPage() === totalPages()" (click)="goToPage(currentPage() + 1)">
+                    Next page
+                </button>
+                <ul class="pagination-list">
+                    @for (page of pageNumbers(); track page) {
+                    <li>
+                        <button type="button" class="pagination-link button" [class.is-danger]="currentPage() === page"
+                            [class.is-white]="currentPage() !== page" [attr.aria-label]="'Goto page ' + page"
+                            [attr.aria-current]="currentPage() === page ? 'page' : null" (click)="goToPage(page)">
+                            {{ page }}
+                        </button>
+                    </li>
+                    }
+                </ul>
+            </nav>
+            }
         </section>
         }
     </section>
