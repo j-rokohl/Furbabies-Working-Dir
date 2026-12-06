@@ -4,11 +4,12 @@ import { AdoptionStatus, Pet, PetInput, PetSex } from '../../models/pets';
 import { PetService } from '../../services/pet.service';
 import { finalize } from 'rxjs';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 
 @Component({
     selector: 'app-pet-form',
     standalone: true,
-    imports: [ReactiveFormsModule],
+    imports: [ReactiveFormsModule, RouterLink],
     templateUrl: './pet-form.html',
     styleUrl: './pet-form.css',
 })

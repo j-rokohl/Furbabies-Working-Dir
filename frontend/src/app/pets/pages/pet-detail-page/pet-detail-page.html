@@ -1,7 +1,7 @@
 <section class="container">
         <!-- Loading State -->
         @if (isLoading()) {
-        <div class="card" aria-live="polite">
+        <div class="card mt-6" aria-live="polite">
             <div class="card-content has-text-centered py-6">
                 <progress class="progress is-small is-danger" max="100">Loading</progress>
                 <p class="has-text-grey mt-3">Loading Pets...</p>
@@ -10,7 +10,7 @@
         } @else if (errorMessage()) {
 
         <!-- Error State -->
-        <div class="card" role="alert">
+        <div class="card mt-6" role="alert">
             <div class="card-content">
                 <div class="notification is-danger is-light">
                     <h1 class="title is-4 mb-2">Could not load this pet</h1>
@@ -27,7 +27,7 @@
         } @else if (pet(); as pet) {
 
         <!-- Pet Details Card -->
-        <article class="card">
+        <article class="card mt-6">
             <div class="card-content">
                 <p class="heading has-text-danger has-text-weight-bold mb-1">Pet Details</p>
                 <h1 class="title is-2 mb-4">{{ pet.name }}</h1>

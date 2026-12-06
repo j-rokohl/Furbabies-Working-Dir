@@ -13,12 +13,12 @@ import { PetForm } from '../../components/pet-form/pet-form';
   styleUrl: './pet-editor-page.css',
 })
 
-export class PetEditorPage implements OnInit{
+export class PetEditorPage implements OnInit {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly petService = inject(PetService);
 
-  petToEdit = signal< Pet | null >(null);
+  petToEdit = signal<Pet | null>(null);
   isLoading = signal(false);
   errorMessage = signal('');
   private petId = '';
@@ -30,30 +30,34 @@ export class PetEditorPage implements OnInit{
     }
   }
 
-  loadPet(): void{
+  loadPet(): void {
     this.isLoading.set(true);
     this.errorMessage.set('');
-    this.petService.getPet(this.petId).pipe(finalize(()=> this.isLoading.set(false))).subscribe({
+    this.petService.getPet(this.petId).pipe(finalize(() => this.isLoading.set(false))).subscribe({
       next: (pet) => this.petToEdit.set(pet),
       error: (error: unknown) => this.errorMessage.set(this.getErrorMessage(error)),
     });
   }
 
-  onPetSaved(): void{
-    this.router.navigate(['/pets']);
-  }
-
-  onEditCancelled(): void{
-    if(this.petId){
+  onPetSaved(): void {
+    if (this.petId) {
       this.router.navigate(['/pet', this.petId]);
       return;
     }
     this.router.navigate(['/pets']);
   }
 
-  private getErrorMessage(error: unknown): string{
-    if(error instanceof HttpErrorResponse){
-      if (error.status === 400){
+  onEditCancelled(): void {
+    if (this.petId) {
+      this.router.navigate(['/pet', this.petId]);
+      return;
+    }
+    this.router.navigate(['/pets']);
+  }
+
+  private getErrorMessage(error: unknown): string {
+    if (error instanceof HttpErrorResponse) {
+      if (error.status === 400) {
         return 'The API could not find an Pet with this ID.'
       }
       return 'The Pet requested failed (HTTP ' + error.status + ').';
