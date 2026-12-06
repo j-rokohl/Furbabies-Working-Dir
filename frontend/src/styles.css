@@ -101,6 +101,41 @@ footer a {
   text-shadow: 0.08em 0.08em 0em #380b80;
 }
 
+.photo-round{
+  border-radius: 15px;
+}
+
+.Available,
+.Pending,
+.Adopted {
+  align-items: center;
+  border-radius: 6px;
+  display: inline-flex;
+  font-size: 1rem;       /* Matches regular body text (16px) */
+  font-weight: 600;      /* Semi-bold */
+  line-height: 1.4;
+  padding: 0.35em 0.85em;
+  white-space: nowrap;
+}
+
+/* Bulma is-success is-light */
+.Available {
+  background-color: #effaf5;
+  color: #257953;
+}
+
+/* Bulma is-warning is-light */
+.Pending {
+  background-color: #fffaeb;
+  color: #946c00;
+}
+
+/* Bulma is-danger is-light */
+.Adopted {
+  background-color: #feecf0;
+  color: #cc0f35;
+}
+
 /* Desktop-only danger underline for .navbar-start links */
 @media screen and (min-width: 1024px) {
   .navbar.is-black .navbar-start .navbar-item {

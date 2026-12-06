@@ -1,50 +1,121 @@
-<a class="back-link" routerLink="/pets">Back to Pets</a>
+<section class="container">
+        <!-- Loading State -->
+        @if (isLoading()) {
+        <div class="card" aria-live="polite">
+            <div class="card-content has-text-centered py-6">
+                <progress class="progress is-small is-danger" max="100">Loading</progress>
+                <p class="has-text-grey mt-3">Loading Pets...</p>
+            </div>
+        </div>
+        } @else if (errorMessage()) {
 
-@if (isLoading()) {
-<section class="message-card" aria-live="polite">
-    <span class="spinner" aria-hidden="true"></span>
-    <p>Loading Pets...</p>
+        <!-- Error State -->
+        <div class="card" role="alert">
+            <div class="card-content">
+                <div class="notification is-danger is-light">
+                    <h1 class="title is-4 mb-2">Could not load this pet</h1>
+                    <p>{{ errorMessage() }}</p>
+                </div>
+                <div class="buttons mt-4">
+                    <button class="button is-danger" type="button" (click)="loadPet()">
+                        Try Again
+                    </button>
+                    <a class="button is-light" routerLink="/pets">Return to Pets</a>
+                </div>
+            </div>
+        </div>
+        } @else if (pet(); as pet) {
+
+        <!-- Pet Details Card -->
+        <article class="card">
+            <div class="card-content">
+                <p class="heading has-text-danger has-text-weight-bold mb-1">Pet Details</p>
+                <h1 class="title is-2 mb-4">{{ pet.name }}</h1>
+
+                <!-- Rounded Image Inside Card Content (Not .card-image) -->
+                @if (pet.photo) {
+                <figure class="image mb-5">
+                    <img class="pet-detail-photo photo-round" [src]="pet.photo" [alt]="pet.name">
+                </figure>
+                }
+
+                @if (pet.description) {
+                <p class="content is-medium mb-5">{{ pet.description }}</p>
+                }
+
+                <!-- Structured Pet Metadata -->
+                <div class="columns is-multiline is-mobile box has-background-white-ter is-shadowless mr-1 ml-1">
+                    @if (pet.animalId) {
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Shelter ID</p>
+                        <p class="has-text-weight-medium">{{ pet.animalId }}</p>
+                    </div>
+                    }
+
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Species</p>
+                        <p class="has-text-weight-medium">{{ pet.species }}</p>
+                    </div>
+
+                    @if (pet.breed) {
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Breed</p>
+                        <p class="has-text-weight-medium">{{ pet.breed }}</p>
+                    </div>
+                    }
+
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Age</p>
+                        <p class="has-text-weight-medium">{{ pet.ageLabel || (pet.ageMonths + ' months') }}</p>
+                    </div>
+
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Color</p>
+                        <p class="has-text-weight-medium">{{ pet.color }}</p>
+                    </div>
+
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Sex</p>
+                        <p class="has-text-weight-medium">{{ pet.sex }}</p>
+                    </div>
+
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">First Day at CCACS</p>
+                        <p class="has-text-weight-medium">{{ pet.intakeDate }}</p>
+                    </div>
+
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Adoption Fee</p>
+                        <p class="has-text-weight-bold has-text-danger">{{ pet.adoptionFee | currency }}</p>
+                    </div>
+
+                    @if (pet.status) {
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Status</p>
+                        <span class="{{ pet.status }}">{{ pet.status }}</span>
+                    </div>
+                    }
+
+                    @if (pet.location) {
+                    <div class="column is-half-tablet is-full-mobile">
+                        <p class="is-size-7 has-text-grey is-uppercase has-text-weight-semibold">Location</p>
+                        <p class="has-text-weight-medium">{{ pet.location }}</p>
+                    </div>
+                    }
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="buttons mt-5">
+                    <a class="button is-light" routerLink="/pets">
+                        <i class="fas fa-arrow-left"></i>
+                        &nbsp;Back to Pets
+                    </a>
+                    <!-- Only Logged In -->
+                    <!-- <a class="button is-danger is-lifting" [routerLink]="['/pet', pet._id, 'edit']">
+                        Edit Pet
+                    </a> -->
+                </div>
+            </div>
+        </article>
+        }
 </section>
-} @else if (errorMessage()) {
-<section class="message-card error-card" role="alert">
-    <h1>Could not load this pet</h1>
-    <p>{{ errorMessage() }}</p>
-    <div class="page-actions">
-        <button class="secondary-button" type="button" (click)="loadPet()">Try Again</button>
-        <a class="plain-link" routerLink="/pets">Return to Pets</a>
-    </div>
-</section>
-} @else if (pet(); as pet) {
-<article class="detail-card">
-    <p class="eyebrow">Pet Details</p>
-    <h1>{{ pet.name }}</h1>
-    @if (pet.photo) {
-        <img [src]="pet.photo" [alt]="pet.name">
-    }
-    @if (pet.description) {
-        <p class="detail-location">{{ pet.description }}</p>
-    }
-    @if (pet.animalId) {
-        <p class="detail-location">Shelter ID: {{ pet.animalId }}</p>
-    }
-    <p class="detail-location">Species: {{ pet.species }}</p>
-    @if (pet.breed) {
-        <p class="detail-location">Breed: {{ pet.breed }}</p>
-    }
-    <p class="detail-location">Age: {{ pet.ageLabel || (pet.ageMonths + ' months') }}</p>
-    <p class="detail-location">Color: {{ pet.color }}</p>
-    <p class="detail-location">Sex: {{ pet.sex }}</p>
-    <p class="detail-location">First Day at CCACS: {{ pet.intakeDate }}</p>
-    <p class="detail-location">Adoption Fee: {{ pet.adoptionFee | currency }}</p>
-    @if (pet.status) {
-        <p class="detail-location">Status: {{ pet.status }}</p>
-    }
-    @if (pet.location) {
-        <p class="detail-location">Location: {{ pet.location }}</p>
-    }
-    <div class="page-actions">
-        <a [routerLink]="['/pet', pet._id, 'edit']">Edit Pet</a>
-        <a routerLink="/pets">Back to Pets</a>
-    </div>
-</article>
-}
