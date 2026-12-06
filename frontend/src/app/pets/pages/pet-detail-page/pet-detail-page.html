@@ -1,4 +1,4 @@
-<section class="container">
+<section class="container main">
         <!-- Loading State -->
         @if (isLoading()) {
         <div class="card mt-6" aria-live="polite">
@@ -20,7 +20,9 @@
                     <button class="button is-danger" type="button" (click)="loadPet()">
                         Try Again
                     </button>
-                    <a class="button is-light" routerLink="/pets">Return to Pets</a>
+                    <a class="button is-light" routerLink="/pets">
+                        <i class="fas fa-arrow-left"></i>
+                        &nbsp;Return to Pets</a>
                 </div>
             </div>
         </div>

@@ -1,5 +1,28 @@
 @charset "UTF-8";
 
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  margin: 0;
+}
+
+main {
+  flex: 1;
+}
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.app-frame {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
 .purple-page {
   min-height: 100vh;
   background-color: #5b21b6;
