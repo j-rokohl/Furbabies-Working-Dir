@@ -11,18 +11,23 @@ import {
   checkPet,
   validatePetBody,
 } from "../middleware/petMiddleware.js";
+import verifyJWT from "../middleware/verifyJWT.js";
+import verifyAdmin from "../middleware/verifyRoles.js";
 
 const router = express.Router();
 
 // Runs automatically whenever an API route contains :id.
 router.param("id", checkPet);
 
-router.route("/").get(getAllPets).post(validatePetBody, createPet);
+router
+  .route("/")
+  .get(getAllPets)
+  .post(verifyJWT, verifyAdmin, validatePetBody, createPet);
 
 router
   .route("/:id")
   .get(getPet)
-  .patch(validatePetBody, updatePet)
-  .delete(deletePet);
+  .patch(verifyJWT, verifyAdmin, validatePetBody, updatePet)
+  .delete(verifyJWT, verifyAdmin, deletePet);
 
 export default router;
