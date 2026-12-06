@@ -4,6 +4,7 @@ import morgan from "morgan";
 import cors from "cors";
 import fs from "node:fs";
 import path from "node:path";
+import authRouter from "./routes/authRoutes.js";
 import petRouter from "./routes/petRoutes.js";
 import { requestLogger } from "./middleware/requestLogger.js";
 import { errorHandler } from "./middleware/errorHandler.js";
@@ -38,6 +39,7 @@ app.get(["/"], (req, res) => {
     const page = indexTemplate;
     res.status(200).send(page);
 });
+app.use("/api/auth", authRouter);
 app.use("/api/pets", petRouter);
 
 // Static file configuration

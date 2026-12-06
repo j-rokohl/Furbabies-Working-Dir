@@ -16,6 +16,13 @@ export async function connectDatabase() {
     console.log(`Connected to MongoDB database: ${databaseName}`);
 }
 
+export function getAuthCollection() {
+    if (!database) {
+        throw new Error("MongoDB is not connected yet.");
+    }
+    return database.collection("users");
+}
+
 export function getPetsCollection() {
     if (!database) {
         throw new Error("MongoDB is not connected yet.");
